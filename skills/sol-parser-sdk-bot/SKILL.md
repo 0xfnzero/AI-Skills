@@ -33,13 +33,13 @@ Current source layout:
 Typical dependency:
 
 ```toml
-sol-parser-sdk = "0.5.1"
+sol-parser-sdk = "0.5.15"
 ```
 
 For max parser performance in Rust:
 
 ```toml
-sol-parser-sdk = { version = "0.5.1", default-features = false, features = ["parse-zero-copy"] }
+sol-parser-sdk = { version = "0.5.15", default-features = false, features = ["parse-zero-copy"] }
 ```
 
 Common Rust imports:
@@ -58,12 +58,12 @@ Use the target repo's language and package manager. Current package names and di
 
 | Language | Package/module | Version | Install |
 |----------|----------------|---------|---------|
-| Rust | `sol-parser-sdk` | `0.5.1` | `cargo add sol-parser-sdk@0.5.1` |
-| Node.js/TypeScript | `sol-parser-sdk-nodejs` | `0.4.4` on npm | `npm install sol-parser-sdk-nodejs@0.4.4` |
-| Python | `sol-parser-sdk-python` | `0.4.5` | `pip install sol-parser-sdk-python==0.4.5` |
-| Go | `github.com/0xfnzero/sol-parser-sdk-golang` | `v0.4.5` | `go get github.com/0xfnzero/sol-parser-sdk-golang@v0.4.5` |
+| Rust | `sol-parser-sdk` | `0.5.15` | `cargo add sol-parser-sdk@0.5.15` |
+| Node.js/TypeScript | `sol-parser-sdk-nodejs` | `0.5.5` on npm | `npm install sol-parser-sdk-nodejs@0.5.5` |
+| Python | `sol-parser-sdk-python` | `0.5.6` | `pip install sol-parser-sdk-python==0.5.6` |
+| Go | `github.com/0xfnzero/sol-parser-sdk-golang` | `v0.5.6` | `go get github.com/0xfnzero/sol-parser-sdk-golang@v0.5.6` |
 
-The Node.js repository has a `v0.4.5` tag/package.json, but npm `latest` is `0.4.4` as of the source review. Do not generate `npm install sol-parser-sdk-nodejs@0.4.5` unless that package version is published or the user is installing from GitHub/tag source.
+The Node.js repository currently has package metadata `0.5.8`, but npm `latest` is `0.5.5` as of the source review. Do not generate `npm install sol-parser-sdk-nodejs@0.5.8` unless that package version is published or the user is installing from GitHub/tag source.
 
 Language-specific entry points:
 

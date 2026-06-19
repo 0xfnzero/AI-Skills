@@ -21,6 +21,13 @@
 
 This repo stores skills in the neutral top-level `skills/` directory. The skills are plain `SKILL.md` folders, so they can be installed into different agent tools instead of being tied to only Cursor.
 
+| Area | Coverage |
+|------|----------|
+| Agent tools | Codex, Claude Code, Cursor, and other tools that read `SKILL.md` folders |
+| SDK stack | `solana-streamer`, `sol-parser-sdk`, `sol-trade-sdk`, `sol-safekey`, and multi-language SDK variants |
+| Bot workflows | Sniping, copy trading, account monitoring, parser integration, trading execution, wallet unlock, and simulation-first safety |
+| Languages | Rust, Node.js/TypeScript, Python, and Go where the FnZero SDK family provides bindings |
+
 ## Why Use These Skills
 
 These skills give coding agents repo-grounded guidance for the FNZero Solana bot SDK stack instead of relying on generic model memory. They help agents:
@@ -59,10 +66,10 @@ Current package names and directly installable package versions:
 
 | SDK | Rust | Node.js/TypeScript | Python | Go |
 |-----|------|--------------------|--------|----|
-| parser | `sol-parser-sdk@0.5.1` | `sol-parser-sdk-nodejs@0.4.4` on npm | `sol-parser-sdk-python==0.4.5` | `github.com/0xfnzero/sol-parser-sdk-golang@v0.4.5` |
-| trade | `sol-trade-sdk@4.0.14` | `sol-trade-sdk@0.1.0` on npm | `sol-trade-sdk==0.1.1` | `github.com/0xfnzero/sol-trade-sdk-golang@v0.1.1` |
+| parser | `sol-parser-sdk@0.5.15` | `sol-parser-sdk-nodejs@0.5.5` on npm | `sol-parser-sdk-python==0.5.6` | `github.com/0xfnzero/sol-parser-sdk-golang@v0.5.6` |
+| trade | `sol-trade-sdk@4.0.21` | `sol-trade-sdk@0.1.2` on npm | `sol-trade-sdk==0.1.2` | `github.com/0xfnzero/sol-trade-sdk-golang@v0.1.2` |
 
-The Node.js SDK source repositories currently have newer tags/package metadata than npm (`sol-parser-sdk-nodejs` `v0.4.5`, `sol-trade-sdk-nodejs` `v0.1.1`). The skills call this out so agents do not generate npm install commands for unpublished versions.
+The `sol-parser-sdk-nodejs` source repository currently has newer package metadata (`0.5.8`) than npm (`0.5.5`). The skills call this out so agents do not generate npm install commands for unpublished versions.
 
 For non-Rust code, the skills instruct agents to inspect the target language's README/examples before assuming API names.
 

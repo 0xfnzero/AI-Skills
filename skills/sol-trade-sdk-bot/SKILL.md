@@ -17,19 +17,19 @@ Use this skill for Chinese or English requests about transaction construction an
 ## Dependency
 
 ```toml
-sol-trade-sdk = "4.0.14"
+sol-trade-sdk = "4.0.21"
 ```
 
 Multi-language package names and directly installable package versions:
 
 | Language | Package/module | Version | Install |
 |----------|----------------|---------|---------|
-| Rust | `sol-trade-sdk` | `4.0.14` | `cargo add sol-trade-sdk@4.0.14` |
-| Node.js/TypeScript | `sol-trade-sdk` | `0.1.0` on npm | `npm install sol-trade-sdk@0.1.0` |
-| Python | `sol-trade-sdk` | `0.1.1` | `pip install sol-trade-sdk==0.1.1` |
-| Go | `github.com/0xfnzero/sol-trade-sdk-golang` | `v0.1.1` | `go get github.com/0xfnzero/sol-trade-sdk-golang@v0.1.1` |
+| Rust | `sol-trade-sdk` | `4.0.21` | `cargo add sol-trade-sdk@4.0.21` |
+| Node.js/TypeScript | `sol-trade-sdk` | `0.1.2` on npm | `npm install sol-trade-sdk@0.1.2` |
+| Python | `sol-trade-sdk` | `0.1.2` | `pip install sol-trade-sdk==0.1.2` |
+| Go | `github.com/0xfnzero/sol-trade-sdk-golang` | `v0.1.2` | `go get github.com/0xfnzero/sol-trade-sdk-golang@v0.1.2` |
 
-The Node.js repository has a `v0.1.1` tag/package.json, but npm `latest` is `0.1.0` as of the source review. Do not generate `npm install sol-trade-sdk@0.1.1` unless that package version is published or the user is installing from GitHub/tag source.
+The Node.js, Python, and Go SDK variants are published/tagged at `0.1.2` / `v0.1.2` as of the source review. Still inspect the target language README/examples before assuming Rust API parity.
 
 Language-specific entry points:
 
@@ -127,7 +127,7 @@ PumpFunParams::from_dev_trade(
 
 For PumpFun V2/USDC-paired coins, use `from_dev_trade_with_quote_mint(..., e.quote_mint)` when the event exposes the quote mint. For sell params from parsed trade data, use `PumpFunParams::from_trade` with bonding curve, associated bonding curve, mint, quote mint, creator, creator vault, reserves, fee recipient, token program, cashback, and mayhem fields from the event.
 
-Required `TradeBuyParams` fields in v4.0.14 include `wait_tx_confirmed`, `create_input_token_ata`, `close_input_token_ata`, `create_mint_ata`, `durable_nonce`, `fixed_output_token_amount`, `gas_fee_strategy`, `simulate`, `use_exact_sol_amount`, and `grpc_recv_us`; do not use older field names such as `wait_transaction_confirmed`.
+Required `TradeBuyParams` fields in v4.0.21 include `wait_tx_confirmed`, `create_input_token_ata`, `close_input_token_ata`, `create_mint_ata`, `durable_nonce`, `fixed_output_token_amount`, `gas_fee_strategy`, `simulate`, `use_exact_sol_amount`, and `grpc_recv_us`; do not use older field names such as `wait_transaction_confirmed`.
 
 ## Gas And Sender Strategy
 

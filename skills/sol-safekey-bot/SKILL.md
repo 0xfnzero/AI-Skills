@@ -21,7 +21,7 @@ Use `sol-safekey` whenever a Chinese or English bot request needs wallet creatio
 For bot integration:
 
 ```toml
-sol-safekey = { version = "0.1.7", features = ["solana-ops"] }
+sol-safekey = { version = "0.1.8", features = ["solana-ops"] }
 ```
 
 For local path development:

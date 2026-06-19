@@ -21,6 +21,13 @@
 
 本仓库把技能统一存放在顶层 `skills/` 目录。每个技能都是标准的 `SKILL.md` 文件夹，因此不会绑定到某一个开发工具，例如只放在 `.cursor/skills/`。
 
+| 范围 | 覆盖内容 |
+|------|----------|
+| Agent 工具 | Codex、Claude Code、Cursor，以及其他读取 `SKILL.md` 文件夹的工具 |
+| SDK 栈 | `solana-streamer`、`sol-parser-sdk`、`sol-trade-sdk`、`sol-safekey` 和多语言 SDK 变体 |
+| Bot 工作流 | 狙击、跟单、账户监听、parser 集成、交易执行、钱包解锁和 simulation-first 安全默认值 |
+| 语言 | Rust、Node.js/TypeScript、Python、Go（当 FnZero SDK 家族提供对应绑定时） |
+
 ## 为什么使用这些 Skills
 
 这些 skills 会给开发工具提供基于 FNZero Solana Bot SDK 栈的上下文，而不是只依赖模型的通用记忆。它们可以帮助 agent：
@@ -59,10 +66,10 @@ SDK 家族包含 Rust 版本，以及可用的多语言版本：
 
 | SDK | Rust | Node.js/TypeScript | Python | Go |
 |-----|------|--------------------|--------|----|
-| parser | `sol-parser-sdk@0.5.1` | `sol-parser-sdk-nodejs@0.4.4` on npm | `sol-parser-sdk-python==0.4.5` | `github.com/0xfnzero/sol-parser-sdk-golang@v0.4.5` |
-| trade | `sol-trade-sdk@4.0.14` | `sol-trade-sdk@0.1.0` on npm | `sol-trade-sdk==0.1.1` | `github.com/0xfnzero/sol-trade-sdk-golang@v0.1.1` |
+| parser | `sol-parser-sdk@0.5.15` | `sol-parser-sdk-nodejs@0.5.5` on npm | `sol-parser-sdk-python==0.5.6` | `github.com/0xfnzero/sol-parser-sdk-golang@v0.5.6` |
+| trade | `sol-trade-sdk@4.0.21` | `sol-trade-sdk@0.1.2` on npm | `sol-trade-sdk==0.1.2` | `github.com/0xfnzero/sol-trade-sdk-golang@v0.1.2` |
 
-Node.js SDK 源码仓库当前有比 npm 更新的 tag/package metadata（`sol-parser-sdk-nodejs` `v0.4.5`、`sol-trade-sdk-nodejs` `v0.1.1`）。技能里会明确这一点，避免开发工具生成尚未发布到 npm 的安装命令。
+`sol-parser-sdk-nodejs` 源码仓库当前 package metadata（`0.5.8`）比 npm（`0.5.5`）更新。技能里会明确这一点，避免开发工具生成尚未发布到 npm 的安装命令。
 
 对于非 Rust 代码，技能会要求开发工具先查看目标语言仓库的 README/examples，再生成 API 调用，避免直接套用 Rust API 名称。
 
