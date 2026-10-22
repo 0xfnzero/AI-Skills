@@ -8,8 +8,18 @@
 </p>
 
 <p align="center">
-    <a href="README.md">English</a> |
-    <a href="README_CN.md">中文</a> |
+    <a href="https://github.com/0xfnzero/solana-bot-dev-skills"><img src="https://img.shields.io/github/stars/0xfnzero/solana-bot-dev-skills?style=social" alt="GitHub stars"></a>
+    <a href="https://github.com/0xfnzero/solana-bot-dev-skills/network"><img src="https://img.shields.io/github/forks/0xfnzero/solana-bot-dev-skills?style=social" alt="GitHub forks"></a>
+</p>
+
+<p align="center">
+    <img src="https://img.shields.io/badge/Solana-9945FF?style=for-the-badge&amp;logo=solana&amp;logoColor=white" alt="Solana">
+    <img src="https://img.shields.io/badge/Open_Source-2EA44F?style=for-the-badge" alt="Open Source">
+</p>
+
+<p align="center">
+    <a href="https://github.com/0xfnzero/solana-bot-dev-skills/blob/main/README_CN.md">中文</a> |
+    <a href="https://github.com/0xfnzero/solana-bot-dev-skills/blob/main/README.md">English</a> |
     <a href="https://fnzero.dev/">Website</a> |
     <a href="https://t.me/fnzero_group">Telegram</a> |
     <a href="https://discord.gg/vuazbGkqQE">Discord</a>
